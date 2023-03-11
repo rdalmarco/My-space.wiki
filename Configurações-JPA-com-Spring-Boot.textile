@@ -1,10 +1,17 @@
 Apliccation.Properties (Conexão com o banco)
 
  spring.jpa.database=POSTGRESQL
+
  spring.datasource.platform=postgres
+
  spring.jpa.show-sql=true
+
  spring.jpa.hibernate.ddl-auto=create-drop
+
  spring.database.driverClassName=org.postgresql.Driver
+
  spring.datasource.url=jdbc:postgresql://localhost:5432/money?createDatabaseIfNotExist=true&useSSL=false
+
  spring.datasource.username=postgres
+
  spring.datasource.password=1234
