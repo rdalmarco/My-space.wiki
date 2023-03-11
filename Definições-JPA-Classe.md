@@ -1,0 +1,1 @@
+Na classe model existem anotações para cada campo que será mapeado no banco
