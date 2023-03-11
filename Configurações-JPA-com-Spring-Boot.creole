@@ -1,6 +1,6 @@
 Apliccation.Properties (Conexão com o banco)
 
- spring.jpa.database=POSTGRESQL
+ spring.jpa.database=POSTGRESQL 
 
  spring.datasource.platform=postgres
 
