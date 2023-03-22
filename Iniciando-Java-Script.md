@@ -4,6 +4,8 @@
 
 * O Java Script é Case Sensitive
 
-* JavaScript é a única linguagem que pode manipular o DOM.
+* JavaScript é a única linguagem que pode manipular o DO
+
 DOM é a sigla para Document Object Model
+
 Em palavras simples, quando falamos DOM queremos dizer o seguinte: que o JavaScript permite manipular elementos HTML como se eles fossem objetos.
