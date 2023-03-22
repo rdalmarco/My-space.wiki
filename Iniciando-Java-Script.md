@@ -8,4 +8,6 @@
 
 * DOM é a sigla para Document Object Model
 
-* Em palavras simples, quando falamos DOM queremos dizer o seguinte: que o JavaScript permite manipular elementos HTML como se eles fossem objetos.
+* Em palavras simples, quando falamos DOM queremos dizer o seguinte: que o JavaScript permite manipular elementos HTML como se eles fossem objetos. 
+
+* O código JavaScript será rodado através do navegador
