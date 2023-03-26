@@ -10,8 +10,11 @@ Essa classe é capaz de:
 ## Executar consultas usando [JPQL] ou mesmo SQL nativo. Por exemplo:
 
 `String jpql = "SELECT f FROM Funcionario f WHERE f.empresa = :emp";`
+
 `EntityManager em = ...;`
+
 `Empresa emp = ...;`
+
 `List<Funcionario> funcionariosDaEmpresa = em`
         `.createQuery(jpql, Funcionario.class)`
         `.setParameter("emp", emp);`
@@ -20,15 +23,21 @@ Essa classe é capaz de:
 ## Persistir entidades. Por exemplo:
 
 `EntityManager em = ...;`
+
 `Funcionario f = new Funcionario();`
+
 `f.setNome("João Silva");`
+
 `em.persist(f);`
 
 ## Atualizar entidades no banco de dados. Por exemplo:
 
 `EntityManager em = ...;`
+
 `Funcionario f = em.find(Funcionario.class, 123);`
+
 `f.setCorFavorita("Amarelo");`
+
 `em.merge(f);`
 
 ## Atualizar entidades a partir do banco de dados. Por exemplo:
