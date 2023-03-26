@@ -50,7 +50,8 @@ Essa classe é capaz de:
 // ... Algum outro processo altera o estado do funcionário 123 aqui.
 // ...
 
-## // Atualiza o estado da instância na memória de acordo com o que há no banco de dados.
+###  Atualiza o estado da instância na memória de acordo com o que há no banco de dados.
+
 `em.refresh(f);`
 
 ## Remover entidades do banco de dados. Por exemplo:
