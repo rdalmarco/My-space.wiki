@@ -43,6 +43,7 @@ Essa classe é capaz de:
 ## Atualizar entidades a partir do banco de dados. Por exemplo:
 
 `EntityManager em = ...;`
+
 `Funcionario f = em.find(Funcionario.class, 123);`
 
 // ...
@@ -55,5 +56,7 @@ Essa classe é capaz de:
 ## Remover entidades do banco de dados. Por exemplo:
 
 `EntityManager em = ...;`
+
 `Funcionario f = em.find(Funcionario.class, 123);`
+
 `em.remove(f);`
