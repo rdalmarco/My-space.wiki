@@ -2,6 +2,8 @@
 
 # Criando um relacionamento entre a playlist e a música, onde uma playlist pode ter várias músicas
 
-OneToMany: Um para muitos.
-MappedBy: Tabela do relacionamento.
-Cascade = cascadeType.all: Define que quando atualizar uma entidade todas as entidades a ela relacionada serão atualizadas, por exemplo, atualizei uma playlist, todas a músicas relacionadas a ela serão atualizadas.
+* OneToMany: Um para muitos.
+
+* MappedBy: Tabela do relacionamento.
+
+* Cascade = cascadeType.all: Define que quando atualizar uma entidade todas as entidades a ela relacionada serão atualizadas, por exemplo, atualizei uma playlist, todas a músicas relacionadas a ela serão atualizadas.
